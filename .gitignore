@@ -1,0 +1,8 @@
+venv/
+.venv/
+dataset/
+selected_dataset/
+__pycache__/
+*.py[cod]
+.streamlit/
+.DS_Store

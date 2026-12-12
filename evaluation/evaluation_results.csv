@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1 Score,Glioma Correct,Glioma Incorrect,No Tumor Incorrect,No Tumor Correct
+MLP,0.5,0.5,0.5,0.5,1,1,1,1
+CNN,0.5,0.0,0.0,0.0,2,0,2,0
+ResNet18,0.5,0.0,0.0,0.0,2,0,2,0
+CNN + LSTM,0.75,1.0,0.5,0.6667,2,0,1,1
+Vision Transformer,0.75,1.0,0.5,0.6667,2,0,1,1
